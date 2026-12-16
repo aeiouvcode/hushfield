@@ -2,5 +2,5 @@
 #app::after{content:"";position:absolute;left:0;right:0;bottom:0;height:min(62%,300px);background:linear-gradient(to top,rgba(26,19,22,.86) 0%,rgba(26,19,22,.80) 30%,rgba(26,19,22,.62) 55%,rgba(26,19,22,.26) 80%,rgba(26,19,22,0) 100%);pointer-events:none;z-index:1}.wordmark{font-size:24px;color:#1f171a}.sound-glyph{font:19px/1 Georgia,serif;color:#241715}
 .sound{font-size:13px}.caption span{font-size:13px}.places button{font-size:13px}
 .period{color:#1f171a}
-.places{flex-wrap:wrap;column-gap:14px;row-gap:0;max-width:calc(100vw - 54px)}.caption{bottom:calc(max(35px,env(safe-area-inset-bottom)) + 120px)}@media(min-width:700px){.caption{bottom:168px}}
+.places{flex-wrap:wrap;column-gap:14px;row-gap:0;max-width:calc(100vw - 54px)}.caption{bottom:calc(max(35px,env(safe-area-inset-bottom)) + 120px)}@media(min-width:700px){.caption{bottom:130px}}
 #app[data-place="lake"] .wordmark,#app[data-place="lake"] .period,#app[data-place="embers"] .wordmark,#app[data-place="embers"] .period,#app[data-place="snow"] .wordmark,#app[data-place="snow"] .period{color:#f4e8d3}
